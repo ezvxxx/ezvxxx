@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Eveliks 👋
 
-<!--
-**ezvxxx/ezvxxx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **AetherOS**, a 64-bit operating system written in Zig. I like working on the parts of software that make everything else possible: booting, drivers, graphics, filesystems, and apps.
 
-Here are some ideas to get you started:
+[![AetherOS](https://img.shields.io/badge/Project-AetherOS-222222?style=for-the-badge)](https://github.com/ezvxxx/AetherOS)
+[![Website](https://img.shields.io/badge/Website-aether--os.lol-555555?style=for-the-badge)](https://aether-os.lol/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+- 🖥️ **AetherOS** — a desktop OS with its own bootloader, window system, and `.ath` apps
+- 🧩 **AetherLang** — a language and SDK for creating AetherOS apps
+- 🎨 Graphics, input, storage, networking, and other system components
+
+## Currently exploring
+
+- Better graphics and window performance
+- App development and process isolation
+- Hardware support beyond QEMU
+
+**[Explore AetherOS →](https://github.com/ezvxxx/AetherOS)**
