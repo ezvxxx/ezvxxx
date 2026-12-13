@@ -1,6 +1,6 @@
 # Hey, I'm Eveliks 👋
 
-I build **AetherOS**, a 64-bit operating system written in Zig. I like working on the parts of software that make everything else possible: booting, drivers, graphics, filesystems, and apps.
+I build **AetherOS**, a 64-bit operating system written in Zig. I like working on booting, drivers, graphics, filesystems, and apps.
 
 [![AetherOS](https://img.shields.io/badge/Project-AetherOS-222222?style=for-the-badge)](https://github.com/ezvxxx/AetherOS)
 [![Website](https://img.shields.io/badge/Website-aether--os.lol-555555?style=for-the-badge)](https://aether-os.lol/)
@@ -18,3 +18,7 @@ I build **AetherOS**, a 64-bit operating system written in Zig. I like working o
 - Hardware support beyond QEMU
 
 **[Explore AetherOS →](https://github.com/ezvxxx/AetherOS)**
+
+## My skills and tools
+
+[![Skills and tools](https://skillicons.dev/icons?i=zig,cpp,cs,go,py,swift,js,ts,html,css,react,nodejs,dotnet,git,github,linux,windows,gcp,androidstudio,robloxstudio,visualstudio,vscode,pycharm,figma,ps,discord,gmail&perline=9)](https://skillicons.dev)
